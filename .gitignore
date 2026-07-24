@@ -3,3 +3,8 @@
 midware-mgmt.exe
 midware-mgmt
 dist/
+
+# IDE
+.vscode/
+.idea/
+.claude/
