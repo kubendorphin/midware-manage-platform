@@ -1,39 +1,5 @@
-# Root .gitignore
+# All-in-One Binary
 
-# General
-.DS_Store
-Thumbs.db
-*.log
-
-# Backend
-backend/server
-backend/midware-mgmt
-backend/*.exe
-
-# Frontend
-frontend/node_modules/
-frontend/dist/
-
-# Database
-data/
-*.db
-*.db-journal
-
-# IDE
-.vscode/
-.idea/
-.claude/
-*.swp
-*.swo
-*~
-
-# Environment
-.env
-.env.local
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
+midware-mgmt.exe
+midware-mgmt
+dist/

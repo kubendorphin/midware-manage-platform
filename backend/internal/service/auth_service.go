@@ -4,7 +4,6 @@ import (
 	"errors"
 
 	"github.com/kubendorphin/midware-mgmt/internal/config"
-	"github.com/kubendorphin/midware-mgmt/internal/model"
 	"github.com/kubendorphin/midware-mgmt/internal/repository"
 	"github.com/kubendorphin/midware-mgmt/internal/util"
 	"gorm.io/gorm"

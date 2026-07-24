@@ -1,5 +1,5 @@
 import apiClient from './api';
-import { LoginRequest, LoginResponse, ApiResponse } from '../types/api';
+import type { LoginRequest, LoginResponse, ApiResponse } from '../types/api';
 import { API_ENDPOINTS } from '../utils/constants';
 
 export const authService = {

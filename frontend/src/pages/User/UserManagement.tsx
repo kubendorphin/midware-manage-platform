@@ -13,7 +13,7 @@ import {
 } from 'antd';
 import { PlusOutlined, EditOutlined, DeleteOutlined } from '@ant-design/icons';
 import { userService } from '../../services/userService';
-import { User, CreateUserRequest, UpdateUserRequest } from '../../types/api';
+import type { User, CreateUserRequest, UpdateUserRequest } from '../../types/api';
 
 const { Option } = Select;
 
