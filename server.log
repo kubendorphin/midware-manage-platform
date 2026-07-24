@@ -1,0 +1,4 @@
+
+2026/07/24 10:50:49 [35mC:/Users/comed/04Project/midware-mgmt/backend/cmd/server/main.go:72
+[0m[31m[error] [0mfailed to initialize database, got error Binary was compiled with 'CGO_ENABLED=0', go-sqlite3 requires cgo to work. This is a stub
+2026/07/24 10:50:49 Failed to initialize database: Binary was compiled with 'CGO_ENABLED=0', go-sqlite3 requires cgo to work. This is a stub

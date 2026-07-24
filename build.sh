@@ -25,8 +25,8 @@ cd backend
 # Set Go proxy if needed (for China)
 # export GOPROXY=https://goproxy.cn,direct
 
-# Build for current platform
-go build -ldflags="-s -w" -o ../midware-mgmt cmd/server/main.go
+# Build for current platform with CGO enabled
+CGO_ENABLED=1 go build -ldflags="-s -w" -o ../midware-mgmt cmd/server/main.go
 
 cd ..
 

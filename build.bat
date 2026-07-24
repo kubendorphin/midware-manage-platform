@@ -22,6 +22,9 @@ cd backend
 REM Set Go proxy if needed (for China)
 REM set GOPROXY=https://goproxy.cn,direct
 
+REM Enable CGO for SQLite support
+set CGO_ENABLED=1
+
 REM Build for Windows
 go build -ldflags="-s -w" -o ..\midware-mgmt.exe cmd\server\main.go
 if %errorlevel% neq 0 exit /b %errorlevel%
