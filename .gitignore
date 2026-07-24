@@ -1,0 +1,33 @@
+# Root .gitignore
+
+# Backend
+backend/server
+backend/midware-mgmt
+backend/*.exe
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Database
+data/
+*.db
+*.db-journal
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
